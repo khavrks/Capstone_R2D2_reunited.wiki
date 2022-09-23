@@ -7,3 +7,13 @@
 * Nisarg to research for the front end.
 * Nikita and Shrey to research technologies used in the backend.
 * Mayank to document keep the documentation up to date and do daily check-ins.
+# September 20, 2022
+* Made Vlog#1
+* Other Miscellaneous concerns addressed.
+#September 23, 2022
+* Presented High Fidelity prototypes.
+* Discussed Styling.
+* Proposed Changes to the High Fidelity Prototypes.
+* Discussed color palettes.
+* Problem-solving discussions.
+* Discussed upcoming Deadlines
