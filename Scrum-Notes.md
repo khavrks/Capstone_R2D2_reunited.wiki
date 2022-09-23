@@ -8,9 +8,11 @@
 * Nikita and Shrey to research technologies used in the backend.
 * Mayank to document keep the documentation up to date and do daily check-ins.
 # September 20, 2022
+## Vlog Meeting #1
 * Made Vlog#1
 * Other Miscellaneous concerns addressed.
-#September 23, 2022
+# September 23, 2022
+## Scrum #2
 * Presented High Fidelity prototypes.
 * Discussed Styling.
 * Proposed Changes to the High Fidelity Prototypes.
