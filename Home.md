@@ -6,9 +6,9 @@
 # Project Idea
 A streaming service that transcribes and translates live-streamed content.
 # Project Background
-One of the fastest upcoming forms of media is live streaming. We plan to build a platform that translates the live stream to the viewers' language of choice. There is no current service in the mainstream that allows viewers to understand a stream if they do not speak the language that the stream is broadcast in. Our project will allow the viewers to broaden the scope of the content they consume and the creators to reach a wider pool of audiences.
+One of the fastest upcoming forms of media is live streaming. We plan to build a platform that translates the live stream to the viewers' language of choice. There is no current service in the mainstream that allows viewers to understand a stream if they do not speak the language that the stream is broadcast. Our project will allow the viewers to broaden the scope of the content they consume and the creators to reach a wider pool of audiences.
 # Mentor
-TBD
+Dr. Yasser Morgan
 # Project Documentation
 ## Docs
 ## Vlogs
