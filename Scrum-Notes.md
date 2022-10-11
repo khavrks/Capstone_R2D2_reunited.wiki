@@ -21,3 +21,9 @@
 * Discussed upcoming Deadlines
 # October 9, 2022
 ## Scrum #3
+* Figure out how to save and hold video so it is able to stream.
+* Switch from Python to Java because it is faster.
+* Need to start hosting soon, and thus find a hosting server.
+* Start looking at redux as an option.
+* Switch from Cassandra DB to Dynamo DB
+* Use AWS as a hosting service
