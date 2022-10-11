@@ -15,4 +15,7 @@ Dr. Yasser Morgan
 * [Vlog #1](https://youtu.be/ySCMK_X2kSI)
 # Scrum Notes
 [September 13, 2022](https://github.com/khavrks/Capstone_R2D2_reunited/wiki/Scrum-Notes#september-13-2022)
-[October 9, 2022]
+
+[September 23, 2022](https://github.com/khavrks/Capstone_R2D2_reunited/wiki/Scrum-Notes#september-23-2022)
+
+[October 9, 2022](https://github.com/khavrks/Capstone_R2D2_reunited/wiki/Scrum-Notes#october-9-2022)
