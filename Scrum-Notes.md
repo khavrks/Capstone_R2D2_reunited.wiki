@@ -27,3 +27,18 @@
 * Start looking at redux as an option.
 * Switch from Cassandra DB to Dynamo DB
 * Use AWS as a hosting service
+# October 15, 2022
+## Scrum #4
+* Decide MVP to present at Bazaar
+** EC2 Django -> NGNiX -> 8uuc -> 8c -> Front-end -> Back-End
+** EC2 RTMP -> Ports -> Linked database (key)
+** S3 CDN - S3 Python -> Local
+** Presentation -> hopefully streamed.
+* Priorities
+1. GUNIC setup
+2. Download as soon as the stream starts (RTMP function)
+3. Trim download to 10s.
+4. S3 bucket setup.
+5. Link Django to RTMP
+6. Database classes in Django
+7. UI
