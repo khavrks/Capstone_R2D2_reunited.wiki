@@ -30,10 +30,10 @@
 # October 15, 2022
 ## Scrum #4
 * Decide MVP to present at Bazaar
-** EC2 Django -> NGNiX -> 8uuc -> 8c -> Front-end -> Back-End
-** EC2 RTMP -> Ports -> Linked database (key)
-** S3 CDN - S3 Python -> Local
-** Presentation -> hopefully streamed.
+* EC2 Django -> NGNiX -> 8uuc -> 8c -> Front-end -> Back-End
+* EC2 RTMP -> Ports -> Linked database (key)
+* S3 CDN - S3 Python -> Local
+* Presentation -> hopefully streamed.
 * Priorities
 1. GUNIC setup
 2. Download as soon as the stream starts (RTMP function)
