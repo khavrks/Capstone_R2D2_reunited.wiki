@@ -18,6 +18,7 @@ Dr. Yasser Morgan
 * [Business Case](https://github.com/khavrks/Capstone_R2D2_reunited/blob/main/Documentation/R2D2s%20Reunited's%20Business%20Case.docx)
 ## Vlogs
 * [Vlog #1](https://youtu.be/ySCMK_X2kSI)
+* [Mid-Ppoint Vlog](https://youtu.be/exxFPSQBN8A)
 # Scrum Notes
 [September 13, 2022](https://github.com/khavrks/Capstone_R2D2_reunited/wiki/Scrum-Notes#september-13-2022)
 
