@@ -19,7 +19,8 @@ Dr. Yasser Morgan
 ## Vlogs
 * [Vlog #1](https://youtu.be/ySCMK_X2kSI)
 * [Mid-Point Vlog](https://youtu.be/exxFPSQBN8A)
-* [Final Vlog](https://youtu.be/YQZZ8GMOSbo)
+* [Final Vlog (Fall)](https://youtu.be/YQZZ8GMOSbo)
+* [Vlog #4](https://youtu.be/cDf5_acQg-8)
 # Scrum Notes
 [September 13, 2022](https://github.com/khavrks/Capstone_R2D2_reunited/wiki/Scrum-Notes#september-13-2022)
 
