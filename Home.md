@@ -16,6 +16,7 @@ Dr. Yasser Morgan
 * [RACI Chart](https://github.com/khavrks/Capstone_R2D2_reunited/blob/main/Documentation/R2D2's%20RACI%20Chart%20(Updated).docx)
 * [Stakeholder Analysis](https://github.com/khavrks/Capstone_R2D2_reunited/blob/main/Documentation/R2D2's%20Stakeholder%20Analysis.docx)
 * [Business Case](https://github.com/khavrks/Capstone_R2D2_reunited/blob/main/Documentation/R2D2s%20Reunited's%20Business%20Case.docx)
+* [Project Experience Report](https://1drv.ms/w/s!AiMUF9w9zosAiJAL8iPFxeQaVDQNQQ?e=2u4tyQ)
 ## Vlogs
 * [Vlog #1](https://youtu.be/ySCMK_X2kSI)
 * [Mid-Point Vlog](https://youtu.be/exxFPSQBN8A)
