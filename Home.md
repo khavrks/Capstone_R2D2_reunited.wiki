@@ -18,6 +18,7 @@ Dr. Yasser Morgan
 * [Business Case](https://github.com/khavrks/Capstone_R2D2_reunited/blob/main/Documentation/R2D2s%20Reunited's%20Business%20Case.docx)
 * [Project Experience Report](https://1drv.ms/w/s!AiMUF9w9zosAiJAL8iPFxeQaVDQNQQ?e=2u4tyQ)
 * [R2D2s' Testing Document](https://1drv.ms/w/s!AiMUF9w9zosAiJAc-kVda-goSvfFKw?e=gkK5wy)
+* [R2D2s' Features - Priority and Reasoning](https://1drv.ms/w/s!AiMUF9w9zosAiJAi6Ynw9eZ_DDPQYg?e=3kqmai)
 ## Vlogs
 * [Vlog #1](https://youtu.be/ySCMK_X2kSI)
 * [Mid-Point Vlog](https://youtu.be/exxFPSQBN8A)
